@@ -1,0 +1,7 @@
+This Bundle can be used for the management of assets in symfony.
+
+# How to works ?
+One service is registered in the DIC. He allows the others services with the tag "lia.subscriber.theme" to subscribe himself.
+
+# Implementation
+Creates a file : **[BUNDLE]/DependencyInjection/ThemeSubscriberAutoService.php
