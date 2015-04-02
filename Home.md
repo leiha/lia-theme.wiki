@@ -1,10 +1,11 @@
 This Bundle can be used for the management of assets in symfony.
 
 # How to works ?
-One service is registered in the DIC. He allows the others services with the tag "lia.subscriber.theme" to subscribe himself.
+A service theme is registered in the DIC. He allows the others services with the tag "lia.subscriber.theme" to subscribe himself.
 
 # Implementation
-Creates a file : **[BUNDLE]/DependencyInjection/ThemeSubscriberAutoService.php** and put inside :
+Creates a file : **[BUNDLE]/DependencyInjection/ThemeSubscriberAutoService.php** 
+and put inside :
 
 ```php
     
@@ -41,3 +42,7 @@ Creates a file : **[BUNDLE]/DependencyInjection/ThemeSubscriberAutoService.php**
 ```
 
 Automatically this class will subscribe to main service (described on top). 
+
+Now you can add asset files (css, javascript) in the $bag object.
+
+All asset files will be loaded in the skeleton of the page.
